@@ -1,5 +1,5 @@
 {
-  "id": "KAGGLE_USERNAME/pdc-a2-fa23-bcs-137-train",
+  "id": "219921992199/pdc-a2-fa23-bcs-137-train",
   "title": "pdc-a2-fa23-bcs-137-train",
   "code_file": "train.py",
   "language": "python",
@@ -10,8 +10,8 @@
   "machine_shape": "NvidiaTeslaT4",
   "dataset_sources": [
     "dansbecker/food-101",
-    "KAGGLE_USERNAME/fa23-bcs-137-batch",
-    "KAGGLE_USERNAME/fa23-bcs-137-ckpt"
+    "219921992199/fa23-bcs-137-batch",
+    "219921992199/fa23-bcs-137-ckpt"
   ],
   "competition_sources": [],
   "kernel_sources": []
